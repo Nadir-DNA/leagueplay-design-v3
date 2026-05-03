@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LeaguePlay — Validation</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.score-hero { text-align:center; padding:24px 0 16px; }
+.score-row { display:flex; align-items:center; justify-content:center; gap:20px; }
+.score-num { font-size:72px; font-weight:900; letter-spacing:-0.05em; line-height:1; }
+.score-left { color:var(--sport-red); }
+.score-right { color:var(--text-disabled); }
+.score-sep { font-size:32px; color:var(--text-secondary); font-weight:200; }
+.validation-row { display:flex; gap:8px; justify-content:center; margin-bottom:20px; }
+.stat-card { border:1.5px solid var(--border-secondary); padding:16px; margin-bottom:8px; }
+.stat-header { display:flex; align-items:center; gap:10px; margin-bottom:12px; }
+.stat-avatar { width:32px; height:32px; border-radius:999px; background:var(--light-gray); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; }
+.counter-row { display:flex; align-items:center; gap:10px; }
+.counter-btn { width:36px; height:36px; border:1.5px solid var(--border-secondary); background:transparent; color:var(--nike-black); font-size:18px; font-weight:700; display:flex; align-items:center; justify-content:center; cursor:pointer; border-radius:0; transition:all 0.1s; }
+.counter-btn:active { background:var(--light-gray); }
+.counter-val { font-size:20px; font-weight:800; width:24px; text-align:center; }
+.comp-toggle { display:flex; background:var(--light-gray); border-radius:30px; padding:3px; width:fit-content; }
+.comp-toggle span { padding:6px 14px; border-radius:30px; font-size:12px; font-weight:700; cursor:pointer; transition:all 0.15s; }
+.comp-toggle .active { background:var(--nike-black); color:var(--nike-white); }
+.vote-row { display:flex; gap:10px; padding:4px 0; }
+.vote-avatar { width:48px; height:48px; border-radius:999px; background:var(--light-gray); display:flex; align-items:center; justify-content:center; font-size:16px; font-weight:700; cursor:pointer; transition:0.15s; border:2px solid transparent; }
+.vote-avatar.selected { border-color:var(--nike-black); background:var(--nike-black); color:var(--nike-white); }
+.mvp-card { border:1.5px solid var(--border-secondary); padding:16px; margin-top:16px; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div style="height:48px;"></div>
+  <div class="p-4">
+    <div class="text-center">
+      <div class="section-label">VALIDATION DU MATCH</div>
+    </div>
+
+    <div class="score-hero">
+      <div class="score-row">
+        <div class="score-num score-left">3</div>
+        <div class="score-sep">—</div>
+        <div class="score-num score-right">2</div>
+      </div>
+    </div>
+
+    <div class="validation-row">
+      <span class="badge badge-green">✓ ÉQUIPE A</span>
+      <span class="badge" style="background:var(--light-gray);color:var(--text-secondary);">⏳ ÉQUIPE B</span>
+    </div>
+
+    <!-- Team A -->
+    <div class="section-label mt-4">ÉQUIPE A</div>
+    <div class="stat-card mt-3">
+      <div class="stat-header">
+        <div class="stat-avatar">K</div>
+        <div class="text-h3">Karim</div>
+        <div class="text-caption text-secondary" style="margin-left:auto;">+6 pts</div>
+      </div>
+      <div class="counter-row">
+        <span class="text-caption">⚽ Buts</span>
+        <div class="counter-row" style="margin-left:auto;">
+          <button class="counter-btn">−</button>
+          <div class="counter-val">2</div>
+          <button class="counter-btn">+</button>
+        </div>
+      </div>
+      <div class="comp-toggle mt-3">
+        <span class="active">🏆 Compétition</span>
+        <span>🤝 Amical</span>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-header">
+        <div class="stat-avatar">A</div>
+        <div class="text-h3">Ahmed</div>
+        <div class="text-caption text-secondary" style="margin-left:auto;">+3 pts</div>
+      </div>
+      <div class="counter-row">
+        <span class="text-caption">⚽ Buts</span>
+        <div class="counter-row" style="margin-left:auto;">
+          <button class="counter-btn">−</button>
+          <div class="counter-val">1</div>
+          <button class="counter-btn">+</button>
+        </div>
+      </div>
+      <div class="comp-toggle mt-3">
+        <span class="active">🏆 Compétition</span>
+        <span>🤝 Amical</span>
+      </div>
+    </div>
+
+    <!-- MVP -->
+    <div class="mvp-card mt-6">
+      <div class="flex items-center gap-2 mb-3">
+        <span style="font-size:18px;">🏅</span>
+        <div class="text-h3">MVP DU MATCH</div>
+      </div>
+      <div class="vote-row">
+        <div class="vote-avatar selected">K</div>
+        <div class="vote-avatar">A</div>
+        <div class="vote-avatar">S</div>
+        <div class="vote-avatar">M</div>
+        <div class="vote-avatar">R</div>
+      </div>
+    </div>
+
+    <button class="btn btn-sport mt-6" style="opacity:0.45;" disabled>EN ATTENTE ÉQUIPE B</button>
+  </div>
+</div>
+</body>
+</html>

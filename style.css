@@ -1,0 +1,216 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+/* ===== NIKE DESIGN SYSTEM (Open Design) ===== */
+:root {
+  /* Nike Podium CDS */
+  --nike-black: #111111;
+  --nike-white: #FFFFFF;
+  --snow: #FAFAFA;
+  --light-gray: #F5F5F5;
+  --hover-gray: #E5E5E5;
+  --dark-surface: #28282A;
+  --deep-charcoal: #1F1F21;
+  --dark-hover: #39393B;
+  --nike-red: #D30005;
+  --success-green: #007D48;
+  --orange-flash: #FF5000;
+  --text-primary: #111111;
+  --text-secondary: #707072;
+  --text-disabled: #9E9EA0;
+  --border-primary: #707072;
+  --border-secondary: #CACACB;
+  
+  /* LeaguePlay sport accent */
+  --sport-red: #FF1744;
+  --sport-red-soft: rgba(255,23,68,0.08);
+  --sport-red-glow: rgba(255,23,68,0.2);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+
+html, body {
+  background: var(--nike-white);
+  color: var(--nike-black);
+  font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+.screen {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--nike-white);
+  position: relative;
+  padding-bottom: 80px;
+}
+
+/* ===== TYPOGRAPHY — Nike style ===== */
+.text-display {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+.text-h1 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+.text-h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.text-h3 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.text-body { font-size: 16px; font-weight: 400; line-height: 1.75; }
+.text-body-medium { font-size: 16px; font-weight: 500; line-height: 1.75; }
+.text-caption { font-size: 14px; font-weight: 500; line-height: 1.5; }
+.text-small { font-size: 12px; font-weight: 500; line-height: 1.5; }
+.text-number { font-size: 42px; font-weight: 900; letter-spacing: -0.04em; line-height: 1; }
+.text-number-lg { font-size: 56px; font-weight: 900; letter-spacing: -0.05em; line-height: 0.9; }
+
+.text-secondary { color: var(--text-secondary); }
+.text-red { color: var(--sport-red); }
+.text-green { color: var(--success-green); }
+
+/* ===== CARDS ===== */
+.card {
+  background: var(--nike-white);
+  border: 1px solid var(--border-secondary);
+  border-radius: 0;
+  padding: 16px;
+}
+.card-dark {
+  background: var(--deep-charcoal);
+  color: var(--nike-white);
+  border-radius: 0;
+  padding: 20px;
+}
+
+/* ===== BUTTONS — Nike pill style ===== */
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; padding: 14px 24px; border: none; border-radius: 30px;
+  font-family: inherit; font-size: 16px; font-weight: 600;
+  cursor: pointer; transition: all 0.15s; letter-spacing: 0.02em;
+}
+.btn:active { transform: scale(0.97); }
+.btn-primary {
+  background: var(--nike-black);
+  color: var(--nike-white);
+}
+.btn-primary:hover { background: var(--dark-hover); }
+.btn-sport {
+  background: var(--sport-red);
+  color: var(--nike-white);
+}
+.btn-sport:hover { background: #E0153E; }
+.btn-outline {
+  background: transparent;
+  color: var(--nike-black);
+  border: 1.5px solid var(--nike-black);
+}
+.btn-outline:hover { background: var(--light-gray); }
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+}
+.btn-sm { padding: 10px 18px; width: auto; font-size: 14px; }
+
+/* ===== INPUTS ===== */
+.input {
+  width: 100%; background: var(--light-gray);
+  border: 1.5px solid transparent; border-radius: 0;
+  padding: 14px 16px; color: var(--nike-black);
+  font-family: inherit; font-size: 16px; font-weight: 400;
+  transition: all 0.15s;
+}
+.input:focus { outline: none; border-color: var(--nike-black); background: var(--nike-white); }
+.input::placeholder { color: var(--text-disabled); }
+
+/* ===== AVATARS ===== */
+.avatar {
+  width: 40px; height: 40px; border-radius: 9999px;
+  background: var(--light-gray);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700;
+}
+.avatar-sm { width: 32px; height: 32px; font-size: 12px; }
+.avatar-lg { width: 72px; height: 72px; font-size: 28px; }
+
+/* ===== BADGES ===== */
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 10px; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.05em; text-transform: uppercase;
+  border-radius: 30px;
+}
+.badge-gold { background: #FEF3C7; color: #92400E; }
+.badge-red { background: var(--sport-red-soft); color: var(--sport-red); }
+.badge-green { background: rgba(0,125,72,0.08); color: var(--success-green); }
+
+/* ===== SEGMENTED ===== */
+.segmented {
+  display: flex; background: var(--light-gray); border-radius: 0;
+}
+.segment {
+  flex: 1; text-align: center; padding: 10px;
+  font-size: 14px; font-weight: 600;
+  color: var(--text-secondary); cursor: pointer;
+  border: none; background: transparent; font-family: inherit;
+  transition: all 0.15s;
+}
+.segment.active { background: var(--nike-black); color: var(--nike-white); }
+
+/* ===== TAB BAR ===== */
+.tabbar {
+  position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: 100%; max-width: 430px;
+  background: var(--nike-white);
+  border-top: 1px solid var(--border-secondary);
+  display: flex; justify-content: space-around;
+  padding: 8px 0 28px; z-index: 100;
+}
+.tabbar-item {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  color: var(--text-secondary); font-size: 10px; font-weight: 600;
+  text-decoration: none; flex: 1; letter-spacing: 0.04em; text-transform: uppercase;
+  transition: color 0.15s;
+}
+.tabbar-item.active { color: var(--nike-black); }
+.tab-icon { width: 22px; height: 22px; }
+
+/* ===== UTILS ===== */
+::-webkit-scrollbar { display: none; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 8px; }
+.gap-3 { gap: 12px; }
+.gap-4 { gap: 16px; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 12px; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.mt-8 { margin-top: 32px; }
+.p-4 { padding: 16px; }
+.p-5 { padding: 20px; }
+.w-full { width: 100%; }
+.z-10 { position: relative; z-index: 10; }
+.h-scroll { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0; }
+.section-label {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--text-secondary);
+}

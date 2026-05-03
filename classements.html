@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LeaguePlay — Classements</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.rank-row { display:flex; align-items:center; gap:12px; padding:14px 16px; border-bottom:1px solid var(--border-secondary); }
+.rank-row.me { background:var(--light-gray); }
+.rank-num { width:28px; text-align:center; font-size:16px; font-weight:800; }
+.rank-1 { color:var(--nike-black); }
+.rank-elo { margin-left:auto; font-size:18px; font-weight:800; letter-spacing:-0.03em; }
+.podium { display:flex; align-items:flex-end; justify-content:center; gap:12px; padding:20px 0 12px; }
+.podium-card { text-align:center; width:96px; padding:16px 10px; }
+.podium-1 { order:2; }
+.podium-2 { order:1; padding-bottom:12px; }
+.podium-3 { order:3; padding-bottom:8px; }
+.podium-avatar { width:56px; height:56px; border-radius:999px; background:var(--light-gray); margin:0 auto 8px; display:flex; align-items:center; justify-content:center; font-size:20px; font-weight:800; }
+.podium-1 .podium-avatar { width:68px; height:68px; font-size:24px; border:3px solid var(--nike-black); }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div style="height:48px;"></div>
+  <div class="p-4">
+    <div class="text-h1" style="text-transform:uppercase;letter-spacing:0.02em;margin-bottom:20px;">CLASSEMENTS</div>
+
+    <div class="segmented">
+      <button class="segment active">LOCAL</button>
+      <button class="segment">RÉGIONAL</button>
+      <button class="segment">NATIONAL</button>
+    </div>
+
+    <div class="h-scroll mt-3" style="gap:16px;border-bottom:1px solid var(--border-secondary);padding-bottom:12px;">
+      <span class="text-caption" style="font-weight:700;text-transform:uppercase;white-space:nowrap;">⚡ ELO</span>
+      <span class="text-caption text-secondary" style="font-weight:600;text-transform:uppercase;white-space:nowrap;">⚽ BUTEURS</span>
+      <span class="text-caption text-secondary" style="font-weight:600;text-transform:uppercase;white-space:nowrap;">🏅 MVP</span>
+      <span class="text-caption text-secondary" style="font-weight:600;text-transform:uppercase;white-space:nowrap;">🛡️ DÉFENSE</span>
+    </div>
+
+    <!-- Podium -->
+    <div class="podium">
+      <div class="podium-card podium-2">
+        <div class="podium-avatar">A</div>
+        <div class="text-h3">Ahmed</div>
+        <div style="font-size:24px;font-weight:900;letter-spacing:-0.03em;margin-top:4px;">1,912</div>
+      </div>
+      <div class="podium-card podium-1">
+        <div class="podium-avatar">K</div>
+        <div class="text-h3">Karim</div>
+        <div style="font-size:32px;font-weight:900;letter-spacing:-0.04em;margin-top:4px;">1,847</div>
+        <span class="badge badge-gold mt-2">GOLD</span>
+      </div>
+      <div class="podium-card podium-3">
+        <div class="podium-avatar">S</div>
+        <div class="text-h3">Samir</div>
+        <div style="font-size:24px;font-weight:900;letter-spacing:-0.03em;margin-top:4px;">1,805</div>
+      </div>
+    </div>
+
+    <!-- List -->
+    <div class="rank-row me">
+      <div class="rank-num">2</div>
+      <div class="avatar avatar-sm">K</div>
+      <div>
+        <div class="text-h3">Karim <span class="badge badge-gold" style="margin-left:6px;">GOLD</span></div>
+        <div class="text-small text-secondary">32 matchs • 68%</div>
+      </div>
+      <div class="rank-elo">1,847 <span style="font-size:12px;color:var(--success-green);">↑23</span></div>
+    </div>
+    <div class="rank-row">
+      <div class="rank-num">1</div>
+      <div class="avatar avatar-sm">A</div>
+      <div>
+        <div class="text-h3">Ahmed</div>
+        <div class="text-small text-secondary">28 matchs • 71%</div>
+      </div>
+      <div class="rank-elo">1,912 <span style="font-size:12px;color:var(--success-green);">↑12</span></div>
+    </div>
+    <div class="rank-row">
+      <div class="rank-num">3</div>
+      <div class="avatar avatar-sm">S</div>
+      <div>
+        <div class="text-h3">Samir</div>
+        <div class="text-small text-secondary">35 matchs • 60%</div>
+      </div>
+      <div class="rank-elo">1,805 <span style="font-size:12px;color:var(--sport-red);">↓8</span></div>
+    </div>
+    <div class="rank-row">
+      <div class="rank-num">4</div>
+      <div class="avatar avatar-sm">M</div>
+      <div>
+        <div class="text-h3">Mehdi</div>
+        <div class="text-small text-secondary">30 matchs • 55%</div>
+      </div>
+      <div class="rank-elo">1,721 <span style="font-size:12px;color:var(--success-green);">↑45</span></div>
+    </div>
+  </div>
+
+  <div class="tabbar">
+    <a href="index.html" class="tabbar-item">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Matchs
+    </a>
+    <a href="classements.html" class="tabbar-item active">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9H4.5a2.5 2.5 0 010-5H6"/><path d="M18 9h1.5a2.5 2.5 0 000-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0012 0V2z"/></svg>
+      Classements
+    </a>
+    <a href="maillot.html" class="tabbar-item">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.47a1 1 0 00.99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.84l.58-3.47a2 2 0 00-1.34-2.23z"/></svg>
+      Maillots
+    </a>
+    <a href="profil.html" class="tabbar-item">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      Profil
+    </a>
+  </div>
+</div>
+</body>
+</html>

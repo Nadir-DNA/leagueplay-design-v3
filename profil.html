@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LeaguePlay — Profil</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.profile-hero { text-align:center; padding:28px 20px; background:var(--deep-charcoal); color:var(--nike-white); }
+.profile-avatar { width:84px; height:84px; border-radius:999px; background:var(--dark-hover); margin:0 auto 14px; display:flex; align-items:center; justify-content:center; font-size:32px; font-weight:900; border:3px solid var(--nike-white); }
+.profile-name { font-size:22px; font-weight:800; letter-spacing:-0.02em; }
+.profile-elo { font-size:52px; font-weight:900; letter-spacing:-0.05em; line-height:1; margin-top:8px; color:var(--sport-red); }
+.stats-grid { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--border-secondary); border:1.5px solid var(--border-secondary); }
+.stat-box { background:var(--nike-white); padding:20px 12px; text-align:center; }
+.stat-box-num { font-size:28px; font-weight:900; letter-spacing:-0.03em; }
+.stat-box-label { font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-secondary); margin-top:4px; }
+.badge-row { display:flex; gap:10px; overflow-x:auto; padding:4px 0; }
+.badge-item { min-width:52px; height:52px; border-radius:999px; background:var(--light-gray); display:flex; align-items:center; justify-content:center; font-size:22px; border:1.5px solid var(--border-secondary); }
+.badge-item.locked { opacity:0.3; }
+.match-card { border-bottom:1px solid var(--border-secondary); padding:14px 0; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div style="height:48px;"></div>
+  
+  <div class="profile-hero">
+    <div class="profile-avatar">K</div>
+    <div class="profile-name">Karim</div>
+    <span class="badge badge-gold" style="margin-top:10px;display:inline-block;">★ GOLD II</span>
+    <div class="profile-elo">1,847</div>
+    <div class="text-caption" style="color:rgba(255,255,255,0.5);margin-top:8px;">Top 4% local • 32 matchs</div>
+  </div>
+
+  <div class="stats-grid mt-0">
+    <div class="stat-box"><div class="stat-box-num">32</div><div class="stat-box-label">Matchs</div></div>
+    <div class="stat-box"><div class="stat-box-num" style="color:var(--success-green);">22</div><div class="stat-box-label">Victoires</div></div>
+    <div class="stat-box"><div class="stat-box-num">47</div><div class="stat-box-label">Buts</div></div>
+    <div class="stat-box"><div class="stat-box-num" style="color:#CA8A04;">8</div><div class="stat-box-label">MVP</div></div>
+  </div>
+
+  <div class="section-label mt-6">BADGES</div>
+  <div class="badge-row mt-2">
+    <div class="badge-item">🔥</div>
+    <div class="badge-item">🏆</div>
+    <div class="badge-item">⚽</div>
+    <div class="badge-item">💪</div>
+    <div class="badge-item locked">🥇</div>
+    <div class="badge-item locked">🛡️</div>
+  </div>
+
+  <div class="section-label mt-6">PROGRESSION</div>
+  <div style="border:1.5px solid var(--border-secondary);padding:16px;margin-top:8px;">
+    <div class="flex justify-between" style="font-size:13px;font-weight:700;">
+      <span>1,847 / 2,000</span>
+      <span style="color:var(--sport-red);">DIAMOND</span>
+    </div>
+    <div style="height:4px;background:var(--light-gray);margin-top:8px;">
+      <div style="height:100%;width:68%;background:var(--nike-black);"></div>
+    </div>
+    <div class="text-small text-secondary mt-2">153 pts avant Diamond • ~5 matchs</div>
+  </div>
+
+  <div class="section-label mt-6">HISTORIQUE</div>
+  <div class="match-card">
+    <div class="flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="avatar avatar-sm">A</div>
+        <div>
+          <div class="text-h3">VS AHMED FC</div>
+          <div class="text-small text-secondary">Hier • Sport5</div>
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:16px;font-weight:800;letter-spacing:-0.03em;">3-2 <span style="color:var(--success-green);">W</span></div>
+        <div style="font-size:12px;color:var(--success-green);font-weight:700;">+12 ELO</div>
+      </div>
+    </div>
+  </div>
+  <div class="match-card">
+    <div class="flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="avatar avatar-sm">S</div>
+        <div>
+          <div class="text-h3">VS SAMIR XI</div>
+          <div class="text-small text-secondary">3j • UrbanSoccer</div>
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:16px;font-weight:800;letter-spacing:-0.03em;">1-4 <span style="color:var(--sport-red);">L</span></div>
+        <div style="font-size:12px;color:var(--sport-red);font-weight:700;">-8 ELO</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabbar">
+    <a href="index.html" class="tabbar-item">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Matchs
+    </a>
+    <a href="classements.html" class="tabbar-item">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9H4.5a2.5 2.5 0 010-5H6"/><path d="M18 9h1.5a2.5 2.5 0 000-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0012 0V2z"/></svg>
+      Classements
+    </a>
+    <a href="maillot.html" class="tabbar-item">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.47a1 1 0 00.99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.84l.58-3.47a2 2 0 00-1.34-2.23z"/></svg>
+      Maillots
+    </a>
+    <a href="profil.html" class="tabbar-item active">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      Profil
+    </a>
+  </div>
+</div>
+</body>
+</html>
